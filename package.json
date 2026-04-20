@@ -1,15 +1,16 @@
 {
-  "name": "dev-utils",
+  "name": "guillaume-dev-utils",
+    "private": false,
   "version": "1.2.4",
   "description": "",
   "main": "dist/index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "tsup src/index.ts --format esm,cjs --dts --clean",
+    "build": "tsup src/index.ts --format esm,cjs",
     "dev": "tsup src/index.ts --watch"
   },
   "keywords": [],
-  "author": "",
+  "author": "Guillaume SERE",
   "license": "ISC",
   "type": "module",
   "devDependencies": {
